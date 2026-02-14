@@ -1,0 +1,5 @@
+openai
+streamlit
+pdfplumber
+python-dotenv
+faiss-cpu
